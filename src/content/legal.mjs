@@ -63,7 +63,7 @@ export const LEGAL = [
 <h2 id="liability">Links and liability</h2>
 <p>We check external links when we publish and review a page, but we have no influence over the content of external sites and accept no responsibility for it.</p>
 <h2 id="odr">Online dispute resolution</h2>
-<p>This website does not sell goods or services to consumers.</p>`)
+<p>Optional printables are available through the separate AdStern checkout. Our space planning tools remain free.</p>`)
   },
   {
     path: '/privacy/', updated: '2026-11-19', title: 'Privacy policy – Small Space Compass', description: 'How smallspacecompass.com handles data: GitHub Pages hosting, Google AdSense advertising and consent, optional Google Analytics, plans stored only in your browser, and your rights.',
